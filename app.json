@@ -8,7 +8,8 @@
     "scheme": "heapexpo56",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "com.mobile-dev.heap-expo-56"
     },
     "android": {
       "adaptiveIcon": {
