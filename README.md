@@ -27,6 +27,8 @@ This is repo is the smallest reproduction step.
 
 Additionaly context, we upgraded `"react-native-gesture-handler": "2.30.0"`, to `"react-native-gesture-handler": "2.31.1"`.
 
+We have not yet been able to able to pinpoint exactly what is causing it but is does seems like a type mismatch happening.
+
 ### How to reproduce the crash?
 
 1. Install the app and run it on your simulator/emulator
